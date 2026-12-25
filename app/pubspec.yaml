@@ -1,0 +1,25 @@
+name: app
+description: "Giao diện và luật tự động của app quản lý nhiều tài khoản game; không kèm phần nối với game."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  equatable: ^3.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.2
+  get_it: ^9.3.0
+  intl: ^0.20.3
+  mobile_scanner: ^7.5.1
+  qr: ^4.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
